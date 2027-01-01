@@ -32,7 +32,7 @@ I'm **Raj**, here to build some cool stuff while I can.
   <!-- <img width="400px" src="https://github-readme-streak-stats.herokuapp.com/?user=raj-patra&theme=gotham" alt="raj patra" /> -->
   <!-- <img width="400px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raj-patra&show_icons=true&theme=gotham&layout=compact&langs_count=10alt="raj patra" /> -->
   <!-- <img width="400px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raj-patra&show_icons=true&theme=gotham&langs_count=10alt="raj patra" /> -->
-<!-- </p> --> -->
+<!-- </p> -->
 
 ## 📋 **Boards and Badges**
 [![An image of @rajpatra's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rajpatra)](https://holopin.io/@rajpatra)
